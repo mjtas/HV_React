@@ -100,7 +100,7 @@
   {
     "name": "Wood Fired Pizza",
     "date": "2027-04-04T00:00:00.000Z",
-    "image": "bakeDay",
+    "image": "pizza",
     "show": false,
     "text": "Join me for an informative and fun day learning how to use live fire to roast veggies and bake pitas and pizzas. First up we will make the pita dough and my pizza dough which uses an overnight yeasted pre-ferment to achieve the most flavourful, tender but chewy crust you have ever had! Then we will head out to the greenhouse and garden to pick the fresh herbs and veggies we need to top a range of pizzas featuring my seasonal garden produce. We will use live fire and even bake directly on the embers to roast our freshly picked veg, and we will make a pizza sauce using fire roasted tomatoes. We will also make pistachio and chilli dukka to enjoy with the freshly baked pitas before stretching, dressing and baking pizzas for lunch. You will receive a recipe for each of the doughs, and recipes for the dukka and roasted tomato sauce we will make on the day. Vegetarians and vegans welcome!",
     "link": "https://square.link/u/gfYKiCLJ",
@@ -131,7 +131,7 @@
     "text": "Join me for a day of cooking and eating! Making your own jams, jellies, cordial, chutney, pickles, sauce and bottled fruit saves so much money and is a fantastic way of reducing the amount of food you buy and making the most of garden produce. First we will head out to the greenhouse and garden to pick the produce we will be preserving. Then we will make roasted tomato ketchup, pickled beetroot, and a berry jam. We will also make roasted tomato passata and bottle it using the hot water bath method, as well as discussing the other methods of bottling tomatoes. We’ll enjoy freshly baked scones for morning tea to have with my jams, and we will have a lunch featuring a huge range of my preserves. You will receive a recipe and a jar or bottle of every preserve we make on the day. This workshop has a small group size and runs from 9:30am - 3pm.",
     "type": "day",
     "show": false,
-    "image": "preserves",
+    "image": "presSummer",
     "link": "https://square.link/u/qqAxIVlW",
     "time": "9:30 am to 3 pm"
   },
@@ -141,7 +141,7 @@
     "text": "Join me for a day of cooking and eating! In this workshop we will make the most of the produce from late Autumn and make a range of preserves perfect for serving with a cheeseboard. First we will head out to the greenhouse and garden to pick the produce we will be preserving. Throughout the day we will learn the methods involved in making a range of preserves, including a chutney, jelly, smoked apple paste, pickle and we will also bottle fruit using the hot water bath method. I’ll make freshly baked scones for morning tea to have with my jams, and we will have a ploughman’s lunch featuring local cheeses, homemade sourdough, and a range of my preserves. You will receive a recipe and a jar or bottle of every preserve we make on the day. This workshop has a small group size and runs from 9:30 am - 3 pm.",
     "type": "day",
     "show": false,
-    "image": "preserves",
+    "image": "presCheeseboard",
     "link": "https://square.link/u/dPk0IuNd",
     "time": "9:30 am to 3 pm"
   }
